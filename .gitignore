@@ -1,0 +1,7 @@
+out/
+librarydb/
+*.class
+derby.log
+*.iml
+.idea/
+.vscode/
